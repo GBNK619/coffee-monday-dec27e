@@ -28,3 +28,5 @@ bun run main.ts
 ```
 
 It writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`, defaulting to `/output/entry.txt`, and prints the line with its character count.
+
+Validated locally before submission.
